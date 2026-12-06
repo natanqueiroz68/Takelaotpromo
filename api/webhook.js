@@ -169,12 +169,12 @@ function renderOrderPlainText(order) {
     `- Delivery Method: Courier`,
     ``,
     `ITEMS IN THIS ORDER:`,
-    `- 1x JBL PartyBox 520 Portable Battery-Powered Party Speaker - Black With 2 JBL Wireless Microphones - R 497.00`,
+    `- 1x JBL PartyBox 520 Portable Battery-Powered Party Speaker - Black With 2 JBL Wireless Microphones - R 399.00`,
     ``,
     `PAYMENT SUMMARY:`,
-    `- Subtotal: R 497.00`,
+    `- Subtotal: R 399.00`,
     `- Shipping: Free`,
-    `- Total Paid: R 497.00`,
+    `- Total Paid: R 399.00`,
     ``,
     `TRACK YOUR ORDER:`,
     `${trackUrl}`,
@@ -528,7 +528,7 @@ async function handler(req, res) {
                     || 'JBL PartyBox 520 Portable Battery-Powered Party Speaker - Black With 2 JBL Wireless Microphones';
   const productPrice = item.totalPrice != null
                     ? item.totalPrice
-                    : (item.price != null ? item.price : (payload.amount != null ? payload.amount : 497));
+                    : (item.price != null ? item.price : (payload.amount != null ? payload.amount : 399));
   const currency     = item.currency || payload.currency || 'ZAR';
 
   // Product image: per-product env var or default
