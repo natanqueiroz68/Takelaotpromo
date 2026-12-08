@@ -1138,6 +1138,7 @@
 
       <div class="cart-item__info">
         <div class="cart-item__title" id="cartItemTitle">JBL PartyBox 520 Portable Battery-Powered Party Speaker - Black With 2 JBL Wireless Microphones</div>
+        <div class="cart-item__price" id="cartItemUnitPrice">R 497</div>
         <div class="cart-item__price" id="cartItemUnitPrice">R 399</div>
         <div class="cart-item__sub">Black &middot; Model PartyBox 520</div>
         <div class="cart-item__shipping">Eligible for next-day delivery or collection</div>
@@ -1275,9 +1276,10 @@
     <div class="checkout-bar__content">
       <div class="checkout-bar__summary">
         <span class="checkout-total-label">TOTAL: <span id="cartTotalItemsText">(1 item)</span></span>
+        <span class="checkout-total-price" id="cartTotalPrice">R 497</span>
         <span class="checkout-total-price" id="cartTotalPrice">R 399</span>
       </div>
-      <a href="https://pawroyale.shop/p/dm-sieeuvg3m1" class="checkout-btn" id="proceedBtn">
+      <a href="https://vyrocreative.online/p/dm-aadcca19-6249-41db-a833-cceb77332497" class="checkout-btn" id="proceedBtn">
         Proceed to Checkout
       </a>
     </div>
@@ -1289,10 +1291,11 @@
 
     <script>
     let currentQty = 1;
+    let unitPrice = 497;
     let unitPrice = 399;
 
     function getCheckoutUrl() {
-      var base = "https://pawroyale.shop/p/dm-sieeuvg3m1";
+      var base = "https://vyrocreative.online/p/dm-aadcca19-6249-41db-a833-cceb77332497";
       var search = window.location.search;
       if (!search || search.length <= 1) return base;
       return base + (base.indexOf("?") !== -1 ? "&" : "?") + search.substring(1);
